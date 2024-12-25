@@ -1,0 +1,235 @@
+
+
+        .hidden,.hidden2,.hidden3{
+            display: none;
+            text-align: center; /* Text ko center align karega */
+            padding: 20px;
+            margin: 50px;
+            background-color: #f0f0f0; /* Background color */
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 10px; /* Border ko thoda rounded banaye */
+        }
+        #result{
+          display: none;
+          margin-top:15px;
+          font-weight:800;
+            
+        }
+        #response{display:none;
+       
+        font-weight: bold ;
+          padding: 20px;
+            
+            background-color: #f0f0f0; /* Background color */
+            font-size: 16px;
+            
+            border-radius: 10px;
+            max-width:500px;
+            margin:  50px auto;
+            
+            }
+        
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            text-decoration: none;
+        }
+       
+        #result-id {
+            margin-top: 10px;
+            color:grey;
+            font-size:18px;
+        }
+.home{color:white;}
+        body {
+            background-color:white ;
+            height:100vh;
+        }
+
+        /* Header Styling */
+        .header {
+            background-color:#3D36E6;
+            color: white;
+            display: flex;
+  justify-content: space-between;
+  align-items: center;
+            
+            padding: 10px 15px;
+            font-size: 18px;
+        }.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.header-right img {
+  margin-right: 10px; /* Space between image and text */
+}
+
+  
+        p{display:inline;}
+        
+
+        /* Hero Section */
+        .hero {
+            
+            text-align: center;
+            padding: 30px;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            background-color: #5B6BC3;
+            
+        }
+
+        .circle {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            background-color: 1;
+            border-radius: 50%;
+            width: 120px;
+            height: 160px;
+            margin: auto;
+        }
+
+        .girl-image {
+            width: 100px;
+            height: 100px;
+        }
+        
+
+#messageDiv{
+    text-align: center; /* Text ko center align karega */
+    padding: 20px;
+    margin: 50px;
+    background-color: #f0f0f0; /* Transparent Background color */
+    font-size: 16px;
+    border-radius: 10px; /* Border ko thoda rounded banaye */
+}
+
+        /* Search Bar */
+        .search-container {
+            display: flex;
+            align-items: center;
+            max-width: 400px;
+            margin: 20px auto;
+            
+        }
+        #searchBar{
+          border:2px solid green;
+          margin:0px 5px;
+        }
+
+        .search-container input {
+            width: 100%;
+            padding: 10px 35px 10px 10px;
+            
+            border-radius: 10px;
+            font-size: 16px;
+            
+            color: black;
+            
+            boder:4px solid grey;
+            
+        }
+        .button{
+          background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 10px ;
+        }
+        
+
+        /* Divider Text */
+        .divider {
+            text-align: center;
+            margin: 10px 0;
+            color: black;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* Heading */
+        .form-heading {
+            text-align: center;
+            color: black;
+            margin: 10px 0 20px 0;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* Form Container */
+        .form-container {
+            background-color: #e86666;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 500px;
+            margin: 0 auto 20px auto;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid white;
+            border-radius: 10px;
+            font-size: 16px; 
+            background-color: #e86666;
+            color: white;
+        }
+        .form-group textarea{
+          background-color:rgba(216, 216, 223, .5);
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: white;
+            opacity: 0.8;
+        }
+
+        .form-group textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        .submit {
+            width: 100%;
+            padding: 10px;
+            background-color: #ffea00;
+            border: none;
+            border-radius: 10px;
+            color: black;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+#or{color:grey;}
+
+
+        button:hover {
+            background-color:#d3fc03 ;
+ ;
+        }
+        
+    
+
+  
